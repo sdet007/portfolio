@@ -1,0 +1,44 @@
+:root {
+    --primary: #4f46e5;
+    --primary-hover: #4338ca;
+    --bg: #f3f4f6;
+    --card: #ffffff;
+    --text: #1f2937;
+    --text-light: #6b7280;
+    --danger: #ef4444;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
+
+body { background-color: var(--bg); color: var(--text); display: flex; justify-content: center; min-height: 100vh; padding: 2rem; }
+
+.container { width: 100%; max-width: 500px; }
+
+/* Cards */
+.card { background: var(--card); padding: 2rem; border-radius: 12px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); margin-bottom: 2rem; }
+.hidden { display: none !important; }
+
+/* Typography */
+h1 { margin-bottom: 1.5rem; color: var(--primary); text-align: center; }
+h2 { margin-bottom: 1rem; font-size: 1.25rem; }
+
+/* Forms */
+input { width: 100%; padding: 0.75rem; margin-bottom: 1rem; border: 1px solid #d1d5db; border-radius: 6px; font-size: 1rem; }
+input:focus { outline: 2px solid var(--primary); border-color: transparent; }
+
+/* Buttons */
+button { width: 100%; padding: 0.75rem; background: var(--primary); color: white; border: none; border-radius: 6px; font-weight: 600; cursor: pointer; transition: background 0.2s; }
+button:hover { background: var(--primary-hover); }
+button.secondary { background: transparent; color: var(--text-light); border: 1px solid #d1d5db; margin-top: 0.5rem; }
+button.secondary:hover { background: #f9fafb; color: var(--text); }
+button.danger { background: var(--danger); width: auto; padding: 0.4rem 0.8rem; font-size: 0.8rem; margin-left: auto; }
+
+/* Task List */
+.task-list { list-style: none; }
+.task-item { display: flex; align-items: center; padding: 1rem; border-bottom: 1px solid #e5e7eb; }
+.task-item:last-child { border-bottom: none; }
+.task-title { margin-left: 0.75rem; flex-grow: 1; }
+.task-completed { text-decoration: line-through; color: var(--text-light); }
+
+/* Alerts */
+.error { color: var(--danger); text-align: center; margin-bottom: 1rem; font-size: 0.9rem; }
